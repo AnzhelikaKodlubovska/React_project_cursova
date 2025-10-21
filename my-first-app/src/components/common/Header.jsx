@@ -1,0 +1,21 @@
+import { Link } from "react-router-dom";
+import "../../styles/components/Header.css";
+
+function Header() {
+  return (
+    <header className="header">
+      <div className="logo">
+        <Link to="/">LikiaTours</Link>
+      </div>
+      <nav className="nav">
+        <Link to="/destinations">Популярні напрямки</Link>
+        <Link to="/reviews">Відгуки</Link>
+        <Link to="/faq">Часті запитання</Link>
+        <Link to="/contacts">Контакти</Link>
+      </nav>
+      <div className="lang-switcher">Ua | Eng</div>
+    </header>
+  );
+}
+
+export default Header;

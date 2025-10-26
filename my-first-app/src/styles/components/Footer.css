@@ -19,7 +19,6 @@ footer::before {
   background: linear-gradient(to right, transparent, #555, transparent);
 }
 
-/* Соц. іконки (опціонально) */
 .footer-icons {
   margin-top: 10px;
 }

@@ -1,62 +1,50 @@
-header {
+/* Header.css */
+.header {
   display: flex;
-  justify-content: space-between;
+  justify-content: space-between; /* простір між логотипом і навігацією */
   align-items: center;
-  background: linear-gradient(90deg, var(--main-color) 0%, #005f73 100%);
-  padding: 20px 60px;
-  color: white;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-  position: sticky;
-  top: 0;
-  z-index: 1000;
+  padding: 15px 30px; /* відступи зверху/знизу і з боків */
+  background-color: #005f73;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
 }
 
-/* Лого (тимчасово текст, пізніше можна замінити на зображення) */
 .logo {
-  font-family: "Playfair Display", serif;
-  font-size: 28px;
-  font-weight: 700;
-  letter-spacing: 1px;
-  color: #fff;
-  cursor: pointer;
-  transition: transform 0.3s ease;
-}
-
-.logo:hover {
-  transform: scale(1.05);
-}
-
-/* Навігація */
-nav {
   display: flex;
-  gap: 25px;
+  align-items: center;
+  gap: 12px; /* відстань між лого і текстом */
 }
 
-nav a {
-  color: white;
+.logo img {
+  width: 50px; /* ширина лого */
+  height: auto; /* пропорційна висота */
+}
+
+.logo a {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white; /* твій колір */
   text-decoration: none;
-  font-size: 16px;
+}
+
+.nav {
+  display: flex;
+  gap: 20px; /* відстань між пунктами меню */
+}
+
+.nav a {
+  text-decoration: none;
+  color: white;
   font-weight: 500;
-  position: relative;
-  transition: color 0.3s ease;
+  transition: color 0.3s;
 }
 
-/* Плавна підкреслена анімація */
-nav a::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  bottom: -4px;
-  width: 0;
-  height: 2px;
-  background-color: #d4af37;
-  transition: width 0.3s ease;
+.nav a:hover {
+  color: var(--accent-color);
 }
 
-nav a:hover {
-  color: #d4af37;
-}
-
-nav a:hover::after {
-  width: 100%;
+.lang-switcher {
+  margin-left: 20px; /* відстань від навігації */
+  font-weight: 500;
+  cursor: pointer;
+  color: white;
 }

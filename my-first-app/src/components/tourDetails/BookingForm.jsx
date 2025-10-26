@@ -6,7 +6,7 @@ function BookingForm({ tourId }) {
 
   return (
     <form onSubmit={handleSubmit}>
-      <input type="text" placeholder="Ваше ім’я" required />
+      <input type="text" placeholder="Ваше ім’я та прізвище" required />
       <input type="email" placeholder="Email" required />
       <button type="submit">Забронювати</button>
     </form>

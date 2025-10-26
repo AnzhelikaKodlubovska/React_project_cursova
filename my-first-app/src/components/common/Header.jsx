@@ -1,10 +1,12 @@
 import { Link } from "react-router-dom";
 import "../../styles/components/Header.css";
+import logo from "../../images/logo.png";
 
 function Header() {
   return (
     <header className="header">
       <div className="logo">
+        <img src={logo} />
         <Link to="/">LikiaTours</Link>
       </div>
       <nav className="nav">

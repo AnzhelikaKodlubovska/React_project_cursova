@@ -2,6 +2,7 @@ import React from "react";
 import { useParams } from "react-router-dom";
 import { tours } from "../data/mockTours";
 import TourDetails from "../components/tourDetails/TourDetails";
+import "../styles/TourDetails.css";
 
 function TourDetailsPage() {
   const { id } = useParams();

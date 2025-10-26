@@ -1,3 +1,6 @@
+import React from "react";
+import "../../styles/ContactForm.css";
+
 function ContactForm() {
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -5,7 +8,7 @@ function ContactForm() {
   };
 
   return (
-    <form onSubmit={handleSubmit}>
+    <form className="contact-form" onSubmit={handleSubmit}>
       <input type="text" placeholder="Ваше ім’я" required />
       <input type="email" placeholder="Email" required />
       <textarea placeholder="Ваше повідомлення" required />

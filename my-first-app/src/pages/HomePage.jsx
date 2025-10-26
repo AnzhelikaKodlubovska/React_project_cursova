@@ -1,11 +1,25 @@
 import React from "react";
 import "../styles/HomePage.css";
 
+// Імпортуємо всі картинки
+import bannerImg from "../images/my-banner.jpg";
+import carpathiansImg from "../images/carpathians.jpg";
+import lvivImg from "../images/lviv.webp";
+import istambulImg from "../images/istambul.jpg";
+import barcelonaImg from "../images/barcelona.jpg";
+import partner1 from "../images/partner1.png";
+import partner2 from "../images/partner2.png";
+import partner3 from "../images/partner3.png";
+import partner4 from "../images/partner4.png";
+import partner5 from "../images/partner5.png";
+import partner6 from "../images/partner6.png";
+import partner7 from "../images/partner7.png";
+
 function HomePage() {
   return (
     <div className="home">
       {/* Hero banner */}
-      <div className="banner">
+      <div className="banner" style={{ backgroundImage: `url(${bannerImg})` }}>
         <div className="banner-content">
           <h1>Відкрий світ із LikiaTours</h1>
           <p>Преміальні подорожі, створені спеціально для вас</p>
@@ -71,22 +85,22 @@ function HomePage() {
         <h2>Популярні напрямки</h2>
         <div className="destination-grid">
           <div className="destination-card">
-            <img src="/images/carpathians.jpg" alt="Карпати" />
+            <img src={carpathiansImg} alt="Карпати" />
             <h3>Карпати</h3>
             <p>Гірські пригоди, гуцульська культура, чисте повітря.</p>
           </div>
           <div className="destination-card">
-            <img src="/images/lviv.webp" alt="Львів" />
+            <img src={lvivImg} alt="Львів" />
             <h3>Львів</h3>
             <p>Місто ароматної кави та європейської вишуканості.</p>
           </div>
           <div className="destination-card">
-            <img src="/images/istambul.jpg" alt="Стамбул" />
+            <img src={istambulImg} alt="Стамбул" />
             <h3>Стамбул</h3>
             <p>Місто, де зустрічаються дві цивілізації — Схід і Захід.</p>
           </div>
           <div className="destination-card">
-            <img src="/images/barcelona.jpg" alt="Барселона" />
+            <img src={barcelonaImg} alt="Барселона" />
             <h3>Барселона</h3>
             <p>Гауді, море та іспанська енергія в одному місці.</p>
           </div>
@@ -118,9 +132,13 @@ function HomePage() {
       <section className="partners">
         <h2>Наші партнери</h2>
         <div className="partner-logos">
-          <img src="/images/partner1.png" alt="Partner 1" />
-          <img src="/images/partner2.png" alt="Partner 2" />
-          <img src="/images/partner3.png" alt="Partner 3" />
+          <img src={partner1} alt="GlobeTrek Adventures" />
+          <img src={partner2} alt="Azure Stay Hotels" />
+          <img src={partner3} alt="Skyline Transport" />
+          <img src={partner4} alt="Sunwaves" />
+          <img src={partner5} alt="Blue Horizon" />
+          <img src={partner6} alt="Urban Escape Hotels" />
+          <img src={partner7} alt="Lotte Hotels" />
         </div>
       </section>
 

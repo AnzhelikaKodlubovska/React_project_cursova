@@ -6,7 +6,8 @@ function TourDetails({ tour }) {
       <h2>{tour.title}</h2>
       <img src={tour.image} alt={tour.title} />
       <p>{tour.description}</p>
-      <p>Ціна: {tour.price} грн</p>
+      <p>Ціна: {tour.price}</p>
+      <p>Кількість ночей: {tour.nights}</p>
       <BookingForm tourId={tour.id} />
     </div>
   );

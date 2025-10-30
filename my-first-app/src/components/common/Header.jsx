@@ -15,7 +15,7 @@ function Header() {
         <Link to="/faq">Часті запитання</Link>
         <Link to="/contacts">Контакти</Link>
       </nav>
-      <div className="lang-switcher">Ua | Eng</div>
+      <div className="lang-switcher">Зареєструватись</div>
     </header>
   );
 }

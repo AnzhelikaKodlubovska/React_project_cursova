@@ -1,6 +1,11 @@
+import "../../styles/TourDetails.css";
+
 function DestinationFilter({ onFilter }) {
   return (
-    <select onChange={(e) => onFilter(e.target.value)}>
+    <select
+      className="destination-filter"
+      onChange={(e) => onFilter(e.target.value)}
+    >
       <option value="">Усі напрямки</option>
       <option value="Україна">Україна</option>
       <option value="Греція">Греція</option>
@@ -10,4 +15,5 @@ function DestinationFilter({ onFilter }) {
     </select>
   );
 }
+
 export default DestinationFilter;

@@ -8,8 +8,18 @@ function TourDetailsPage() {
   const { id } = useParams();
   const tour = tours.find((t) => t.id === parseInt(id));
 
+  if (!tour) {
+    return (
+      <main className="tour-details-page">
+        <p className="not-found">Тур не знайдено</p>
+      </main>
+    );
+  }
+
   return (
-    <main>{tour ? <TourDetails tour={tour} /> : <p>Тур не знайдено</p>}</main>
+    <main className="tour-details-page">
+      <TourDetails tour={tour} />
+    </main>
   );
 }
 

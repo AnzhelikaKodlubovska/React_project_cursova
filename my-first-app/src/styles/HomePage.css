@@ -283,6 +283,34 @@ blockquote span {
   border-radius: 2px;
 }
 
+.home.has-mask {
+  position: relative;
+}
+
+.home.has-mask::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("../images/my-mask.png");
+  background-repeat: repeat;
+  background-size: 200px cover; /* або cover / contain */
+  opacity: 0.2; /*  маску легкою, декоративною */
+  z-index: 1;
+  pointer-events: none; /* щоб не перекривало кнопки */
+}
+
+/* Елементи над маскою */
+.banner,
+footer,
+header,
+section {
+  position: relative;
+  z-index: 2;
+}
+
 /* ===== Анімації ===== */
 @keyframes fadeInUp {
   from {

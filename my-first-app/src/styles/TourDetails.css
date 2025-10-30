@@ -1,68 +1,88 @@
-.tour-details {
-  max-width: 1000px;
-  margin: 40px auto;
+.tour-details-page {
   padding: 20px;
-  background: #fff;
-  border-radius: 20px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-  overflow: hidden;
 }
 
-.tour-header {
+/* Дві колонки */
+.tour-details-container {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 15px;
-}
-
-.tour-image {
-  width: 100%;
-  height: clamp(250px, 40vh, 400px);
-  object-fit: cover;
-  border-radius: 16px;
-  display: block;
+  gap: 30px;
+  max-width: 1200px;
   margin: 0 auto;
+  align-items: flex-start;
 }
 
-.tour-title-block {
-  text-align: center;
+/*  Фото зліва */
+.tour-image-block {
+  flex: 0 0 40%;
 }
 
-.tour-title-block h1 {
-  font-size: 2rem;
-  color: #004d40;
-  margin-bottom: 5px;
+.tour-image-block img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
 }
 
-.tour-country {
-  color: #00796b;
-  font-weight: 500;
+.tour-info-block {
+  flex: 1;
+  max-width: 50%;
 }
 
-.tour-price {
-  font-size: 1.2rem;
-  font-weight: bold;
-  color: #e65100;
+.tour-info-block h1 {
+  margin-bottom: 15px;
 }
 
-.tour-info {
-  margin-top: 20px;
-  line-height: 1.6;
+.tour-info-block .price {
+  font-size: 18px;
+  margin-top: 10px;
+  margin-bottom: 20px;
 }
 
-.book-btn {
-  display: inline-block;
-  margin-top: 20px;
-  background-color: #00796b;
-  color: white;
+/*  Кнопка */
+.booking-btn {
+  background-color: #0e5686;
+  color: #fff;
   border: none;
   padding: 12px 24px;
-  border-radius: 12px;
+  font-size: 16px;
+  border-radius: 8px;
   cursor: pointer;
-  font-size: 1rem;
   transition: 0.3s;
 }
 
-.book-btn:hover {
-  background-color: #004d40;
+.booking-btn:hover {
+  background-color: #0b4b76;
+}
+
+.destination-filter {
+  padding: 8px 14px;
+  margin-top: 14px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #0a6d7c;
+  outline: none;
+  background-color: white;
+  color: #004b55;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.destination-filter:hover {
+  border-color: #009fb3;
+}
+
+.destination-filter:focus {
+  box-shadow: 0 0 4px #0b4b76;
+  border-color: #009fb3;
+}
+
+/* Адаптив для мобільних */
+@media (max-width: 768px) {
+  .tour-details-container {
+    flex-direction: column;
+  }
+
+  .tour-info-block,
+  .tour-image-block {
+    max-width: 100%;
+  }
 }
